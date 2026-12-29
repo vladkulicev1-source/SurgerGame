@@ -1,0 +1,1939 @@
+fileFormatVersion: 2
+guid: e67285bb855878b489b27e45a9595d65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5045982675743052183
+    second: SettingsLogo_0
+  - first:
+      213: -4714556612629467730
+    second: SettingsLogo_1
+  - first:
+      213: 5644859834958569513
+    second: SettingsLogo_2
+  - first:
+      213: -3079389679191606769
+    second: SettingsLogo_3
+  - first:
+      213: -6565693889058379098
+    second: SettingsLogo_4
+  - first:
+      213: -5889008787268640541
+    second: SettingsLogo_5
+  - first:
+      213: 1006579109906843026
+    second: SettingsLogo_6
+  - first:
+      213: 310529118424567836
+    second: SettingsLogo_7
+  - first:
+      213: -6820807541107022418
+    second: SettingsLogo_8
+  - first:
+      213: 1657525385382875422
+    second: SettingsLogo_9
+  - first:
+      213: 5545100805474909258
+    second: SettingsLogo_10
+  - first:
+      213: -3157666955728316055
+    second: SettingsLogo_11
+  - first:
+      213: -1818341353396843639
+    second: SettingsLogo_12
+  - first:
+      213: 3576712256553971430
+    second: SettingsLogo_13
+  - first:
+      213: 2477188132064199262
+    second: SettingsLogo_14
+  - first:
+      213: -6487324836051021898
+    second: SettingsLogo_15
+  - first:
+      213: -8913182711610099342
+    second: SettingsLogo_16
+  - first:
+      213: -8990574140023455948
+    second: SettingsLogo_17
+  - first:
+      213: 5031946984228952842
+    second: SettingsLogo_18
+  - first:
+      213: 4060773078481540686
+    second: SettingsLogo_19
+  - first:
+      213: 5459967456013235627
+    second: SettingsLogo_20
+  - first:
+      213: 8264216594961957173
+    second: SettingsLogo_21
+  - first:
+      213: -2965347909301578059
+    second: SettingsLogo_22
+  - first:
+      213: 8898689969739663747
+    second: SettingsLogo_23
+  - first:
+      213: 1048478835079836637
+    second: SettingsLogo_24
+  - first:
+      213: -3850727795615560257
+    second: SettingsLogo_25
+  - first:
+      213: 1103008656884721407
+    second: SettingsLogo_26
+  - first:
+      213: 290344039269573899
+    second: SettingsLogo_27
+  - first:
+      213: -6562121437382118276
+    second: SettingsLogo_28
+  - first:
+      213: -5870502355460500714
+    second: SettingsLogo_29
+  - first:
+      213: -6867103296348081988
+    second: SettingsLogo_30
+  - first:
+      213: 3017047695160117648
+    second: SettingsLogo_31
+  - first:
+      213: 8824422266436313026
+    second: SettingsLogo_32
+  - first:
+      213: -1534027108035531449
+    second: SettingsLogo_33
+  - first:
+      213: -1289180135390796172
+    second: SettingsLogo_34
+  - first:
+      213: 217006727760920526
+    second: SettingsLogo_35
+  - first:
+      213: -1215770550113126724
+    second: SettingsLogo_36
+  - first:
+      213: -275261941559287543
+    second: SettingsLogo_37
+  - first:
+      213: -4239328882886459612
+    second: SettingsLogo_38
+  - first:
+      213: 1356768440389904955
+    second: SettingsLogo_39
+  - first:
+      213: -510009208971600041
+    second: SettingsLogo_40
+  - first:
+      213: 6388432352857240788
+    second: SettingsLogo_41
+  - first:
+      213: 2005378307591697092
+    second: SettingsLogo_42
+  - first:
+      213: 5485795995843967227
+    second: SettingsLogo_43
+  - first:
+      213: 5432133208196323830
+    second: SettingsLogo_44
+  - first:
+      213: -3553636351325153650
+    second: SettingsLogo_45
+  - first:
+      213: 6390961977909704332
+    second: SettingsLogo_46
+  - first:
+      213: -1304934630266021643
+    second: SettingsLogo_47
+  - first:
+      213: -891726304901068926
+    second: SettingsLogo_48
+  - first:
+      213: -5827540660591378924
+    second: SettingsLogo_49
+  - first:
+      213: 736286673757764383
+    second: SettingsLogo_50
+  - first:
+      213: 5329710529624875019
+    second: SettingsLogo_51
+  - first:
+      213: -3028538132252912774
+    second: SettingsLogo_52
+  - first:
+      213: 653493936738731948
+    second: SettingsLogo_53
+  - first:
+      213: -1529781015748779880
+    second: SettingsLogo_54
+  - first:
+      213: 7524202120961979094
+    second: SettingsLogo_55
+  - first:
+      213: 4048642388410451635
+    second: SettingsLogo_56
+  - first:
+      213: -4202130356289455485
+    second: SettingsLogo_57
+  - first:
+      213: -1725484701411719650
+    second: SettingsLogo_58
+  - first:
+      213: -7003946827495329678
+    second: SettingsLogo_59
+  - first:
+      213: 4606689921533809454
+    second: SettingsLogo_60
+  - first:
+      213: 4439258773910616238
+    second: SettingsLogo_61
+  - first:
+      213: -466618050201453498
+    second: SettingsLogo_62
+  - first:
+      213: 8784126207510270391
+    second: SettingsLogo_63
+  - first:
+      213: 3571131981472024055
+    second: SettingsLogo_64
+  - first:
+      213: 1653465085333319641
+    second: SettingsLogo_65
+  - first:
+      213: 7106233642309277097
+    second: SettingsLogo_66
+  - first:
+      213: -4407889925006255652
+    second: SettingsLogo_67
+  - first:
+      213: -2379292137665584252
+    second: SettingsLogo_68
+  - first:
+      213: -4060523452197977383
+    second: SettingsLogo_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SettingsLogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 2172
+        height: 679
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7919072428ee60640800000000000000
+      internalID: 5045982675743052183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_1
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 681
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead60c65db7829eb0800000000000000
+      internalID: -4714556612629467730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_2
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 667
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9206395bc12965e40800000000000000
+      internalID: 5644859834958569513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_3
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 627
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ab7cee66fc345d0800000000000000
+      internalID: -3079389679191606769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_4
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 613
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aae8b6c138f1e4a0800000000000000
+      internalID: -6565693889058379098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_5
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0e2b395b9064ea0800000000000000
+      internalID: -5889008787268640541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_6
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 611
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295835c0e5618fd00800000000000000
+      internalID: 1006579109906843026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_7
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 616
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c109c1486983f4400800000000000000
+      internalID: 310529118424567836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_8
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 598
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5a207fdaf9751a0800000000000000
+      internalID: -6820807541107022418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_9
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 599
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1150f95e86b00710800000000000000
+      internalID: 1657525385382875422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_10
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 595
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c701aadc724fc40800000000000000
+      internalID: 5545100805474909258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_11
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 573
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96913d042a6bd24d0800000000000000
+      internalID: -3157666955728316055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_12
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 578
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bc06e4c24f3c6e0800000000000000
+      internalID: -1818341353396843639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_13
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 568
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee6fabd8d803a130800000000000000
+      internalID: 3576712256553971430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_14
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 127
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52008d3b7db06220800000000000000
+      internalID: 2477188132064199262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_15
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 136
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf0c94de6468f5a0800000000000000
+      internalID: -6487324836051021898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 112
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279b3504c830e4480800000000000000
+      internalID: -8913182711610099342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_17
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 110
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fb61924701b3380800000000000000
+      internalID: -8990574140023455948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_18
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 84
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b909b2f1115d540800000000000000
+      internalID: 5031946984228952842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 122
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e469c589993ca5830800000000000000
+      internalID: 4060773078481540686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_20
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 114
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5bcdc1973b5cb40800000000000000
+      internalID: 5459967456013235627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_21
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 116
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5318899153560b270800000000000000
+      internalID: 8264216594961957173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_22
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 95
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6d1ae99c7f8d6d0800000000000000
+      internalID: -2965347909301578059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_23
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 111
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3890aa4516f7e7b70800000000000000
+      internalID: 8898689969739663747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_24
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 112
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3f27702f1fc8e00800000000000000
+      internalID: 1048478835079836637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_25
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 95
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd8c9fc8777f8ac0800000000000000
+      internalID: -3850727795615560257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_26
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 85
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff66bc9878cae4f00800000000000000
+      internalID: 1103008656884721407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_27
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 101
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05a05b8d52870400800000000000000
+      internalID: 290344039269573899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_28
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 94
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74fcdff159aee4a0800000000000000
+      internalID: -6562121437382118276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_29
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 90
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613dea10639c78ea0800000000000000
+      internalID: -5870502355460500714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_30
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 108
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb032497fe523b0a0800000000000000
+      internalID: -6867103296348081988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_31
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0990e6cc4e4bed920800000000000000
+      internalID: 3017047695160117648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_32
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 94
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfdbfa2c45a67a70800000000000000
+      internalID: 8824422266436313026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_33
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 73
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74de8bd097a06bae0800000000000000
+      internalID: -1534027108035531449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_34
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 93
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476aa8a4f79eb1ee0800000000000000
+      internalID: -1289180135390796172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_35
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 95
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf3f0a1876f20300800000000000000
+      internalID: 217006727760920526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_36
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 87
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb630284027b02fe0800000000000000
+      internalID: -1215770550113126724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_37
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901ac29f8b21e2cf0800000000000000
+      internalID: -275261941559287543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_38
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 90
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fbf7987d0ea25c0800000000000000
+      internalID: -4239328882886459612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_39
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 97
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aa6e345b534d210800000000000000
+      internalID: 1356768440389904955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_40
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 86
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fd11b93551ce8f0800000000000000
+      internalID: -510009208971600041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_41
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 98
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d43ba7a06548a850800000000000000
+      internalID: 6388432352857240788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_42
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 95
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2f64022f884db10800000000000000
+      internalID: 2005378307591697092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_43
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf83a8aa466712c40800000000000000
+      internalID: 5485795995843967227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_44
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 83
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f915274f50d26b40800000000000000
+      internalID: 5432133208196323830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_45
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8659520192feaec0800000000000000
+      internalID: -3553636351325153650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_46
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 100
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86f552ee0241b850800000000000000
+      internalID: 6390961977909704332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_47
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f853eb1ed0f3ede0800000000000000
+      internalID: -1304934630266021643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_48
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 81
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287008776a3ff93f0800000000000000
+      internalID: -891726304901068926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_49
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 89
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e3e4315aa602fa0800000000000000
+      internalID: -5827540660591378924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_50
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 82
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b7f2a24d0d73a00800000000000000
+      internalID: 736286673757764383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_51
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0023f91d7fe6f940800000000000000
+      internalID: 5329710529624875019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_52
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 87
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7317565d9878f5d0800000000000000
+      internalID: -3028538132252912774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_53
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 79
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca70f2ae54da11900800000000000000
+      internalID: 653493936738731948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_54
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8906824754025cae0800000000000000
+      internalID: -1529781015748779880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_55
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 83
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2fd2ec6f55b6860800000000000000
+      internalID: 7524202120961979094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_56
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 85
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b64bc73dcaaf2830800000000000000
+      internalID: 4048642388410451635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_57
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 83
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a3b7d64b80fa5c0800000000000000
+      internalID: -4202130356289455485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_58
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 51
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16cbfa5ec8dd08e0800000000000000
+      internalID: -1725484701411719650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_59
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 80
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270ba69087bfcce90800000000000000
+      internalID: -7003946827495329678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_60
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23156b83104eef30800000000000000
+      internalID: 4606689921533809454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_61
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 72
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea87afca55a6b9d30800000000000000
+      internalID: 4439258773910616238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_62
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 69
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cf4f70b5d3689f0800000000000000
+      internalID: -466618050201453498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_63
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 69
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b159d4de3c77e970800000000000000
+      internalID: 8784126207510270391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_64
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 67
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f54da1dd953f8130800000000000000
+      internalID: 3571131981472024055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_65
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfadc31cb942f610800000000000000
+      internalID: 1653465085333319641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_66
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 67
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a556c4e8d96e9260800000000000000
+      internalID: 7106233642309277097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_67
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 63
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd99afa977704d2c0800000000000000
+      internalID: -4407889925006255652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_68
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 67
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4832095286e0bfed0800000000000000
+      internalID: -2379292137665584252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SettingsLogo_69
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2c89d0f6f16a7c0800000000000000
+      internalID: -4060523452197977383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SettingsLogo_0: 5045982675743052183
+      SettingsLogo_1: -4714556612629467730
+      SettingsLogo_10: 5545100805474909258
+      SettingsLogo_11: -3157666955728316055
+      SettingsLogo_12: -1818341353396843639
+      SettingsLogo_13: 3576712256553971430
+      SettingsLogo_14: 2477188132064199262
+      SettingsLogo_15: -6487324836051021898
+      SettingsLogo_16: -8913182711610099342
+      SettingsLogo_17: -8990574140023455948
+      SettingsLogo_18: 5031946984228952842
+      SettingsLogo_19: 4060773078481540686
+      SettingsLogo_2: 5644859834958569513
+      SettingsLogo_20: 5459967456013235627
+      SettingsLogo_21: 8264216594961957173
+      SettingsLogo_22: -2965347909301578059
+      SettingsLogo_23: 8898689969739663747
+      SettingsLogo_24: 1048478835079836637
+      SettingsLogo_25: -3850727795615560257
+      SettingsLogo_26: 1103008656884721407
+      SettingsLogo_27: 290344039269573899
+      SettingsLogo_28: -6562121437382118276
+      SettingsLogo_29: -5870502355460500714
+      SettingsLogo_3: -3079389679191606769
+      SettingsLogo_30: -6867103296348081988
+      SettingsLogo_31: 3017047695160117648
+      SettingsLogo_32: 8824422266436313026
+      SettingsLogo_33: -1534027108035531449
+      SettingsLogo_34: -1289180135390796172
+      SettingsLogo_35: 217006727760920526
+      SettingsLogo_36: -1215770550113126724
+      SettingsLogo_37: -275261941559287543
+      SettingsLogo_38: -4239328882886459612
+      SettingsLogo_39: 1356768440389904955
+      SettingsLogo_4: -6565693889058379098
+      SettingsLogo_40: -510009208971600041
+      SettingsLogo_41: 6388432352857240788
+      SettingsLogo_42: 2005378307591697092
+      SettingsLogo_43: 5485795995843967227
+      SettingsLogo_44: 5432133208196323830
+      SettingsLogo_45: -3553636351325153650
+      SettingsLogo_46: 6390961977909704332
+      SettingsLogo_47: -1304934630266021643
+      SettingsLogo_48: -891726304901068926
+      SettingsLogo_49: -5827540660591378924
+      SettingsLogo_5: -5889008787268640541
+      SettingsLogo_50: 736286673757764383
+      SettingsLogo_51: 5329710529624875019
+      SettingsLogo_52: -3028538132252912774
+      SettingsLogo_53: 653493936738731948
+      SettingsLogo_54: -1529781015748779880
+      SettingsLogo_55: 7524202120961979094
+      SettingsLogo_56: 4048642388410451635
+      SettingsLogo_57: -4202130356289455485
+      SettingsLogo_58: -1725484701411719650
+      SettingsLogo_59: -7003946827495329678
+      SettingsLogo_6: 1006579109906843026
+      SettingsLogo_60: 4606689921533809454
+      SettingsLogo_61: 4439258773910616238
+      SettingsLogo_62: -466618050201453498
+      SettingsLogo_63: 8784126207510270391
+      SettingsLogo_64: 3571131981472024055
+      SettingsLogo_65: 1653465085333319641
+      SettingsLogo_66: 7106233642309277097
+      SettingsLogo_67: -4407889925006255652
+      SettingsLogo_68: -2379292137665584252
+      SettingsLogo_69: -4060523452197977383
+      SettingsLogo_7: 310529118424567836
+      SettingsLogo_8: -6820807541107022418
+      SettingsLogo_9: 1657525385382875422
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
